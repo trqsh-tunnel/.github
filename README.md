@@ -1,7 +1,8 @@
-# algorithco-cli — `.github`
+# trqsh-tunnel — `.github`
 
-Org profile and community health for [@algorithco-cli](https://github.com/algorithco-cli), part of official [Algorithco](https://github.com/algorithco).
+Org profile and community health for [@trqsh-tunnel](https://github.com/trqsh-tunnel).
 
 - Profile page: [`profile/README.md`](profile/README.md)
-- Shared defaults (as added): `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue/PR templates
-- Flagship: [`algorithco-cli/algo`](https://github.com/algorithco-cli/algo)
+- Flagship: [`trqsh-tunnel/trqsh`](https://github.com/trqsh-tunnel/trqsh) — Fast, open-source developer tunneling, QUIC-first ngrok / Cloudflare Tunnel alternative (Go, Apache-2.0)
+- Releases: [`trqsh-tunnel/trqshcli`](https://github.com/trqsh-tunnel/trqshcli)
+- Author: [Otabek Hamroqulov](https://github.com/Hamroqulovv)
