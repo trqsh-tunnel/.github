@@ -1,8 +1,25 @@
-# trqsh-tunnel — `.github`
+<div align="center">
 
-Org profile and community health for [@trqsh-tunnel](https://github.com/trqsh-tunnel).
+<a href="https://github.com/trqsh-tunnel">
+  <picture>
+    <source media="(max-width: 600px)" srcset="profile/assets/hero-mobile.svg" />
+    <img src="profile/assets/hero.svg" width="1280" alt="trqsh — Your localhost, live on the internet." />
+  </picture>
+</a>
 
-- Profile page: [`profile/README.md`](profile/README.md)
-- Flagship: [`trqsh-tunnel/trqsh`](https://github.com/trqsh-tunnel/trqsh) — Fast, open-source developer tunneling, QUIC-first ngrok / Cloudflare Tunnel alternative (Go, Apache-2.0)
-- Releases: [`trqsh-tunnel/trqshcli`](https://github.com/trqsh-tunnel/trqshcli)
-- Author: [Otabek Hamroqulov](https://github.com/Hamroqulovv)
+### The home of our GitHub organization profile
+
+[View the organization](https://github.com/trqsh-tunnel) &nbsp; / &nbsp; [Explore trqsh](https://github.com/trqsh-tunnel/trqsh) &nbsp; / &nbsp; [Download the CLI](https://github.com/trqsh-tunnel/trqshcli/releases)
+
+</div>
+
+## What's here
+
+| Path | Purpose |
+| :--- | :--- |
+| [`profile/README.md`](profile/README.md) | The public profile displayed on [@trqsh-tunnel](https://github.com/trqsh-tunnel). |
+| [`profile/assets/`](profile/assets/) | Desktop and mobile banners, using the original trqsh logo. |
+
+The profile uses standard GitHub Markdown, HTML, and self-contained SVGs. Its image URLs point to this repository so they resolve on the organization page. Update `profile/README.md` to edit the public profile.
+
+Created and maintained by [Otabek Hamroqulov](https://github.com/Hamroqulovv).

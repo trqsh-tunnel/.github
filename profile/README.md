@@ -1,108 +1,144 @@
 <div align="center">
 
-# trqsh-tunnel — trqsh
+<a href="https://trqsh.uz">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trqsh-tunnel/.github/main/profile/assets/hero-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/trqsh-tunnel/.github/main/profile/assets/hero.svg" width="1280" alt="trqsh — Your localhost, live on the internet. Open-source developer tunneling with QUIC-first transport." />
+  </picture>
+</a>
 
-**Your localhost, live on the internet.** Fast, open-source developer tunneling — a QUIC-first ngrok / Cloudflare Tunnel alternative. Agent, edge, control plane, dashboard & desktop app.
+<br />
 
-[![CI](https://github.com/trqsh-tunnel/trqsh/actions/workflows/ci.yml/badge.svg)](https://github.com/trqsh-tunnel/trqsh/actions/workflows/ci.yml)
-[![Go](https://img.shields.io/badge/Go-1.26%2B-00ADD8)](https://go.dev)
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/trqsh-tunnel/trqsh/blob/main/LICENSE)
-[![Topic](https://img.shields.io/badge/QUIC--first-tunneling-2dd4bf)](https://github.com/trqsh-tunnel/trqsh)
+[Website](https://trqsh.uz) &nbsp; / &nbsp; [Documentation](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/README.md) &nbsp; / &nbsp; [Download CLI](https://github.com/trqsh-tunnel/trqshcli/releases) &nbsp; / &nbsp; [Contribute](https://github.com/trqsh-tunnel/trqsh/blob/main/CONTRIBUTING.md)
 
-**Created and maintained by [Otabek Hamroqulov](https://github.com/Hamroqulovv)**
+[![CI](https://github.com/trqsh-tunnel/trqsh/actions/workflows/ci.yml/badge.svg?style=flat-square)](https://github.com/trqsh-tunnel/trqsh/actions/workflows/ci.yml)
+[![Go](https://img.shields.io/badge/built_with-Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/trqsh-tunnel/trqsh)
+[![QUIC first](https://img.shields.io/badge/transport-QUIC_first-2dd4bf?style=flat-square)](https://github.com/trqsh-tunnel/trqsh#why-trqsh)
+[![License](https://img.shields.io/badge/license-Apache--2.0-2dd4bf?style=flat-square)](https://github.com/trqsh-tunnel/trqsh/blob/main/LICENSE)
+
+### Local development. Public possibilities.
+
+We build **trqsh**, an open-source alternative to ngrok and Cloudflare Tunnel.\
+Bring local HTTP, TCP, and UDP services online with an interactive console or desktop app.
 
 </div>
 
+<br />
+
+<table>
+  <tr>
+    <td width="22%" valign="top"><b>01 &nbsp; Connect</b></td>
+    <td>QUIC-first transport with a TLS-over-TCP fallback when UDP is blocked. Use reserved subdomains or verified custom domains for stable HTTP endpoints.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>02 &nbsp; Inspect</b></td>
+    <td>Manage tunnels from the console or desktop app. Inspect and replay HTTP traffic locally, or automate workflows with the loopback agent API.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>03 &nbsp; Make it yours</b></td>
+    <td>Explore the source, run your own stack, or contribute. The agent, edge, control plane, and web interfaces are open source.</td>
+  </tr>
+</table>
+
+<sub>HTTP, TCP, and UDP availability depends on plan entitlements and edge networking. See the <a href="https://github.com/trqsh-tunnel/trqsh/blob/main/docs/README.md">guides and limitations</a>.</sub>
+
+## From localhost to live
+
+Keep your local app running on port **3000**, then install and open trqsh:
+
+```sh
+npm install -g @trqsh-uz/trqsh
+trqsh
+```
+
+Inside the interactive console, log in and open your tunnel:
+
 ```text
-# In your terminal: trqsh
-# Inside its console:
 /login
 /http 3000
 /ls
 ```
 
-The console prints the actual assigned public URL. Keep your local HTTP app running on port 3000. `/quit` leaves its background daemon and tunnels running; `/down` stops them.
+Approve the device code in your browser when prompted, then **use the public HTTPS URL printed by the console**. Run `/pin traffic` to watch completed HTTP exchanges, and `/down` to stop the daemon and its tunnels.
 
-## Why trqsh
+<details>
+<summary><b>More installation options and console commands</b></summary>
 
-Sourced from [`trqsh-tunnel/trqsh`](https://github.com/trqsh-tunnel/trqsh#why-trqsh):
+On macOS or Linux, you can also use the install script:
 
-- **QUIC-first transport**, with TLS-over-TCP + yamux fallback where UDP is blocked.
-- **HTTP, TCP and UDP workflows**, subject to plan entitlements and edge networking.
-- **Interactive console and desktop UI**, with local tunnel management and HTTP replay.
-- **Reserved subdomains and verified custom domains** for stable HTTP endpoints.
-- **Loopback agent API** for scripts and integrations; a separate cloud Control API.
-- **Apache-2.0 source** for the agent, edge, control plane and web interfaces.
-
-## Repositories
-
-| Repo | What it is |
-|------|------------|
-| [**`trqsh-tunnel/trqsh`](https://github.com/trqsh-tunnel/trqsh)** | Main monorepo — `cmd/{trqshd,trqsh,trqshapi}` (edge, agent/CLI, control plane), `internal/{server,agent,api,billing}`, `desktop/` (Tauri v2 app), `web/{dashboard,site}` (Next.js), `deploy/` (docker, helm, terraform, CI/CD), `docs/`, `plan/`. Go, Apache-2.0. |
-| [**`trqsh-tunnel/trqshcli`](https://github.com/trqsh-tunnel/trqshcli)** | Release artifacts for the CLI — prebuilt binaries, checksums, and packages via GoReleaser. Install via `curl -fsSL https://trqsh.uz/install.sh \| sh`, `npm i -g @trqsh-uz/trqsh`, `pip install trqsh`, `brew`, `scoop`, `winget`, or `.deb`/`.rpm` from Releases. |
-| [**`trqsh-tunnel/coinprice`](https://github.com/trqsh-tunnel/coinprice)** | Telegram bot for live crypto prices in USD/RUB/UZS with watchlist auto-alerts, premium subscriptions and admin panel. Python + aiogram 3. |
-| [`.github`](https://github.com/trqsh-tunnel/.github) | This org profile + community health files. |
-
-## Quickstart
-
-```bash
-# macOS / Linux
+```sh
 curl -fsSL https://trqsh.uz/install.sh | sh
-# Windows / macOS / Linux with npm
-npm install -g @trqsh-uz/trqsh
-
 trqsh --version
-trqsh                # open the interactive console
+trqsh
 ```
 
-Inside the console:
+Prebuilt binaries, checksums, and available packages live in [CLI releases](https://github.com/trqsh-tunnel/trqshcli/releases).
+
+| Command | What it does |
+| :--- | :--- |
+| `/pin traffic` | Watch completed HTTP exchanges. |
+| `/stop all` | Stop this agent's tunnels. |
+| `/quit` | Leave the console while the daemon and tunnels keep running. |
+| `/down` | Stop the daemon and exit. |
+| `/uninstall` | Explain local-data removal. Use the original package manager to remove the program. |
+
+See the [documentation index](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/README.md) for configuration, automation, and troubleshooting.
+
+</details>
+
+## Explore our projects
+
+| Project | What you'll find |
+| :--- | :--- |
+| [**trqsh**](https://github.com/trqsh-tunnel/trqsh) | Our Go tunneling platform: agent, edge, control API, Next.js dashboard, Tauri desktop app, and deployment tools. |
+| [**trqshcli**](https://github.com/trqsh-tunnel/trqshcli) | CLI releases, prebuilt binaries, checksums, and packages. |
+| [**coinprice**](https://github.com/trqsh-tunnel/coinprice) | A Python Telegram bot for crypto prices in USD, RUB, and UZS, with watchlists and alerts. |
+| [**.github**](https://github.com/trqsh-tunnel/.github) | This organization's profile and brand assets. |
+
+## Under the hood
+
+**Go** at the core. **QUIC / HTTP/3** for transport. **Redis + PostgreSQL** for coordination and storage. **Next.js + Tauri** for web and desktop.
+
+<details>
+<summary><b>Architecture and self-hosting</b></summary>
 
 ```text
-/login               # approve the device code in your browser
-/http 3000           # public HTTPS URL for a local HTTP app
-/pin traffic         # watch completed HTTP exchanges
-/stop all            # stop this agent's tunnels
-/down                # stop the daemon and exit
+Local service  <-->  trqsh agent  <== QUIC / TCP ==>  trqsh edge  <-->  Public client
+                                                       |
+                                                  Control API
+                                                       |
+                                               PostgreSQL + Redis
 ```
 
-Full guides: [`trqsh/docs`](https://github.com/trqsh-tunnel/trqsh/tree/main/docs) index, website `/docs`, Control API Swagger at `/docs` on the API origin. Uninstall: `/uninstall` / `/uninstall yes` + remove via original package manager (`npm uninstall -g @trqsh-uz/trqsh`, `python -m pip uninstall trqsh`).
+- **Agent** (`cmd/trqsh`): authenticates with an edge, registers tunnels, and forwards streams to local services.
+- **Edge** (`cmd/trqshd`): accepts public traffic, resolves subdomains and SNI through a Redis registry, and connects clients to agents.
+- **Control plane** (`cmd/trqshapi`): manages identity, API keys, domains, quotas, and billing; enforces entitlements at tunnel bind time.
 
-## Architecture
+The repository includes Docker, Helm, and Terraform deployment tooling. Start with the [self-hosting guide](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/content/self-hosting.md), [development setup](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/DEVELOPMENT.md), or [deployment guide](https://github.com/trqsh-tunnel/trqsh/blob/main/deploy/README.md).
 
-```text
- Developer machine            trqsh Cloud                        Public
- ┌──────────────┐   QUIC/TCP  ┌───────────────────────────┐    ┌─────────┐
- │ trqsh agent   │────mux──────▶│ edge (trqshd)             │◀───│ browser │
- │ localhost:3k │             │  ingress + vhost/SNI router│    │ *.trqsh.uz│
- │ inspector    │             │  registry (Redis)          │    └─────────┘
- └──────────────┘             │  ┌──────────────────────┐  │
-                              │  │ control API (trqshapi)│──┼──▶ Postgres
-                              │  │ auth · quotas · domains│  │   Redis
-                              │  └──────────┬───────────┘  │
-                              │     optional │ billing      │
-                              └──────────────┴─────────────┘
-```
+</details>
 
-- **agent** (`cmd/trqsh`) opens an authenticated, multiplexed session to its configured **edge**, registers tunnels, and forwards streams to local services.
-- **edge** (`cmd/trqshd`) accepts public traffic, resolves subdomain/SNI → session via a Redis registry, and welds the two connections.
-- **control plane** (`cmd/trqshapi`) owns identity, API keys, domains, quotas, and billing, and enforces entitlements at the edge on every bind.
+<details>
+<summary><b>Security model</b></summary>
 
-## Built with
+Public HTTPS terminates at the edge; the agent-to-edge connection is encrypted. The documented HTTP upstream uses local plain HTTP. The platform includes hashed API keys, bounded protocol frames, rate limiting, timeouts, and production configuration checks. CI runs gosec, govulncheck, CodeQL, and Trivy.
 
-Go 1.26 · QUIC (`quic-go`) / HTTP/3 · yamux · Redis · PostgreSQL · Next.js dashboard + site · Tauri v2 desktop · Docker / Helm / Terraform (DigitalOcean DOKS) · GitHub Actions (CI, CodeQL, gosec, govulncheck, Trivy, cosign-signed releases).
+Read the [security policy](https://github.com/trqsh-tunnel/trqsh/blob/main/SECURITY.md) for the full security model, deployment hardening, and vulnerability reporting.
 
-Local stack: `docker compose -p trqsh-local -f deploy/docker-compose.dev.yml -f deploy/docker-compose.local.yml --profile web up -d --build --wait` → site `:3004`, dashboard `:3005`, API `:8081`, transport `:4443`. See [`docs/DEVELOPMENT.md`](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/DEVELOPMENT.md) and [`deploy/README.md`](https://github.com/trqsh-tunnel/trqsh/blob/main/deploy).
+</details>
 
-## Security
+## Build with us
 
-Public HTTPS terminates at the edge; agent→edge transport is encrypted. argon2id-hashed API keys, HMAC-pinned JWTs, constant-time comparisons, bounded frames, per-IP rate limits, server timeouts, fail-closed production config (`TRQSH_ENV=production` refuses dev-default secrets). See [`SECURITY.md`](https://github.com/trqsh-tunnel/trqsh/blob/main/SECURITY.md) to report a vulnerability.
+Found a bug, have an idea, or want to improve the docs? [Open an issue](https://github.com/trqsh-tunnel/trqsh/issues) or read the [contribution guide](https://github.com/trqsh-tunnel/trqsh/blob/main/CONTRIBUTING.md). Our [code of conduct](https://github.com/trqsh-tunnel/trqsh/blob/main/CODE_OF_CONDUCT.md) helps keep collaboration welcoming.
 
-## Contributing & License
-
-See [`CONTRIBUTING.md`](https://github.com/trqsh-tunnel/trqsh/blob/main/CONTRIBUTING.md) and [`CODE_OF_CONDUCT.md`](https://github.com/trqsh-tunnel/trqsh/blob/main/CODE_OF_CONDUCT.md).
-
-**Apache-2.0** — [`trqsh-tunnel/trqsh/LICENSE`](https://github.com/trqsh-tunnel/trqsh/blob/main/LICENSE). Whole stack open: agent/CLI, edge, control plane, billing. Self-host, fork, or build on it.
+The trqsh platform is currently licensed under [Apache-2.0](https://github.com/trqsh-tunnel/trqsh/blob/main/LICENSE). See its [licensing notes](https://github.com/trqsh-tunnel/trqsh/blob/main/docs/open-source/LICENSING.md) for planned changes.
 
 ---
 
-<sub>© 2026 trqsh-tunnel · Author [@Hamroqulovv](https://github.com/Hamroqulovv) (Otabek Hamroqulov) · [`trqsh`](https://github.com/trqsh-tunnel/trqsh) · [`trqshcli`](https://github.com/trqsh-tunnel/trqshcli) · [`trqsh.uz`](https://trqsh.uz)</sub>
+<div align="center">
+
+**A local idea. A public URL.**
+
+<sub>Created and maintained by <a href="https://github.com/Hamroqulovv">Otabek Hamroqulov</a> · <a href="https://trqsh.uz">trqsh.uz</a> · <a href="https://github.com/trqsh-tunnel/trqsh">Explore the source ↗</a></sub>
+
+</div>
