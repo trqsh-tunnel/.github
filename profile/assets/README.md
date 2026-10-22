@@ -7,6 +7,6 @@ Both are self-contained SVGs with editable text, accessible titles and descripti
 
 Keep the main tagline and console commands in sync between both banners. The console is illustrative; actual public URLs are assigned by trqsh. Preserve equivalent text and runnable commands in `profile/README.md` for readers using assistive technology or browsing with images disabled.
 
-The organization profile uses absolute `raw.githubusercontent.com` image URLs because it is rendered outside this repository. The repository README uses relative paths. SVGs contain no scripts, external fonts, or external image dependencies.
+Both READMEs use absolute `raw.githubusercontent.com` image URLs pinned to the commit containing the current banners. This gives each banner revision a distinct URL so GitHub's image cache does not keep showing an older logo, and lets images resolve on the organization page outside this repository. SVGs contain no scripts, external fonts, or external image dependencies.
 
-The `profile/logo*` files use the same source logo: `logo.png` is the 1024px export, `logo-128.png`, `logo-256.png`, and `logo-512.png` are resized exports, and `logo.svg` embeds the original PNG. When replacing `trqsh.png`, refresh both banners and all logo exports together.
+The `profile/logo*` files use the same source logo: `logo.png` is the 1024px export, `logo-128.png`, `logo-256.png`, and `logo-512.png` are resized exports, and `logo.svg` embeds the original PNG. When replacing `trqsh.png`, refresh both banners and all logo exports together, then update the image URLs in both READMEs to the commit containing the refreshed banners.

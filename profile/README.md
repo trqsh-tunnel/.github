@@ -2,8 +2,8 @@
 
 <a href="https://trqsh.uz">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trqsh-tunnel/.github/main/profile/assets/hero-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/trqsh-tunnel/.github/main/profile/assets/hero.svg" width="1280" alt="trqsh — Your localhost, live on the internet. Open-source developer tunneling with QUIC-first transport." />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trqsh-tunnel/.github/26a2e72ec736e076e2a7bdd631d5f53c22d7d4ec/profile/assets/hero-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/trqsh-tunnel/.github/26a2e72ec736e076e2a7bdd631d5f53c22d7d4ec/profile/assets/hero.svg" width="1280" alt="trqsh — Your localhost, live on the internet. Open-source developer tunneling with QUIC-first transport." />
   </picture>
 </a>
 
