@@ -1,11 +1,6 @@
 <div align="center">
 
-<a href="https://trqsh.uz">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/trqsh-tunnel/.github/b9c93532be83971c8f314b443631e2c0f867e954/profile/assets/hero-mobile.svg" />
-    <img src="https://raw.githubusercontent.com/trqsh-tunnel/.github/b9c93532be83971c8f314b443631e2c0f867e954/profile/assets/hero.svg" width="1280" alt="trqsh — Your localhost, live on the internet. Open-source developer tunneling with QUIC-first transport." />
-  </picture>
-</a>
+<h1><a href="https://trqsh.uz">trqsh</a></h1>
 
 <br />
 
